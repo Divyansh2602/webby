@@ -152,9 +152,20 @@ choke_control/
 - [x] `main.py` — runs end-to-end, asserts **0 constraint violations** across A/B/C, writes results. VERIFIED: 0 violations, A/B track <0.4 bbl/hr, C settles ~155 (naive baseline: 168 violations on C).
 - [x] `requirements.txt`, `README.md`, `report.md`
 - [x] `notebook/choke_control_solution.ipynb` (executed with outputs).
-- [ ] Fill `IDEA_Presentation_Format.pptx` (use the `pptx` skill) with plots + sections.
-- [ ] Export deck → PDF, report → PDF; build `<10MB` ZIP bundle in `submission/`.
-- [x] Commit + push to `claude/model-xdvxii` (core solution pushed; docs/deck/packaging in progress).
+- [x] Fill `IDEA_Presentation_Format.pptx` (use the `pptx` skill) with plots + sections. 6 slides: title, Process Understanding & Model, Control Strategy, Results (A&B), Safety Performance & Lessons Learned, Artifacts & References. Validator passed; visually QA'd.
+- [x] Export deck → PDF, report → PDF; build `<10MB` ZIP bundle in `submission/`. **2.59 MB, 24 files.**
+- [x] Commit + push to `claude/model-xdvxii`.
+
+**STATUS: COMPLETE.** All deliverables built and verified. Ready to upload
+`choke_control/submission/choke_control_submission.zip` (2.59 MB) to the portal
+before the midnight 26 July deadline.
+
+### Verified results (reproduce with `python main.py`)
+| Scenario | Target | Settled Q | Violations | Naive baseline |
+|---|---|---|---|---|
+| A | 130 | 129.9 | **0** | 0 |
+| B | 100→150 | 149.7 | **0** | 0 |
+| C | 185 (infeasible) | 154.9 (max safe) | **0** | **168** |
 
 ## 7. Environment notes for a fresh session
 
