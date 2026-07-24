@@ -142,19 +142,19 @@ choke_control/
 - [x] Project folder scaffolded at `/home/user/webby/choke_control/`.
 - [x] Input CSV + PPTX copied into repo (so they survive into a new container).
 - [x] Data analyzed; model form, envelope numbers, and scenario targets decided (Section 2–4 above).
-- [ ] `dataio.py`
-- [ ] `model_id.py` (+ model-validation plot, print identified params)
-- [ ] `envelope.py`
-- [ ] `simulator.py`
-- [ ] `controller.py`
-- [ ] `plotting.py`
-- [ ] `scenarios.py`
-- [ ] `main.py` — runs end-to-end, asserts **0 constraint violations** across A/B/C, writes results.
-- [ ] `requirements.txt`, `README.md`, `report.md`
-- [ ] `notebook/choke_control_solution.ipynb`
+- [x] `dataio.py`
+- [x] `model_id.py` (+ model-validation plot, print identified params)
+- [x] `envelope.py`
+- [x] `simulator.py`
+- [x] `controller.py`
+- [x] `plotting.py`
+- [x] `scenarios.py`
+- [x] `main.py` — runs end-to-end, asserts **0 constraint violations** across A/B/C, writes results. VERIFIED: 0 violations, A/B track <0.4 bbl/hr, C settles ~155 (naive baseline: 168 violations on C).
+- [x] `requirements.txt`, `README.md`, `report.md`
+- [x] `notebook/choke_control_solution.ipynb` (executed with outputs).
 - [ ] Fill `IDEA_Presentation_Format.pptx` (use the `pptx` skill) with plots + sections.
 - [ ] Export deck → PDF, report → PDF; build `<10MB` ZIP bundle in `submission/`.
-- [ ] Commit + push to `claude/model-xdvxii`.
+- [x] Commit + push to `claude/model-xdvxii` (core solution pushed; docs/deck/packaging in progress).
 
 ## 7. Environment notes for a fresh session
 
